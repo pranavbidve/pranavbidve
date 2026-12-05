@@ -16,8 +16,8 @@
 ### Featured work
 
 <p align="center">
-  <a href="https://github.com/pranavbidve/partselect-agent"><img src="./assets/card-partselect.svg" width="49%" alt="PartSelect AI Agent" /></a>
   <a href="https://github.com/pranavbidve/shopify-competitive-intelligence"><img src="./assets/card-shopify.svg" width="49%" alt="Shopify Competitive Intelligence" /></a>
+  <a href="https://github.com/pranavbidve/partselect-agent"><img src="./assets/card-partselect.svg" width="49%" alt="PartSelect AI Agent" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/pranavbidve/HexaNote"><img src="./assets/card-hexanote.svg" width="49%" alt="HexaNote" /></a>
@@ -81,11 +81,3 @@ More: [MCP Restaurant Platform](https://github.com/pranavbidve/MCP-Restaurant-Pl
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranavbidve/pranavbidve/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pranavbidve/pranavbidve/output/github-snake.svg" />
-    <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/pranavbidve/pranavbidve/output/github-snake.svg" />
-  </picture>
-</p>
